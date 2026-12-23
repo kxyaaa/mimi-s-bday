@@ -63,7 +63,7 @@ pc.onclick = () => { flip += 180; card.style.setProperty('--f', flip + 'deg') };
 let added = 0;
 $$('.chips button').forEach((b, i) => b.onclick = () => { b.disabled = true; $$('.top')[i].classList.add('show'); $('#cook').textContent = b.dataset.m; if (++added == 4) { $('#candle').classList.add('show'); $('#blow').classList.remove('hide') } });
 let blown = false;
-$('#blow').onclick = function () { if (blown) return go(3); blown = true; $('#flame').style.display = 'none'; $('#cook').textContent = "WELL DONE, CHEF MIMI! Ramen spesialnya udah jadiii. Semoga kehidupanmu ke depannya sehangat ramen ini (tapi jangan sepanas kuahnya, nanti kepanasan)."; this.textContent = "Haus? Lanjut"; fireworks() };
+$('#blow').onclick = function () { if (blown) return go(3); blown = true; $('#flame').style.display = 'none'; $('#cook').textContent = "WELL DONE, CHEF NATUYY! Ramen spesialnya udah jadiii. Semoga kehidupanmu ke depannya sehangat ramen ini (tapi jangan sepanas kuahnya, nanti kepanasan)."; this.textContent = "Haus? Lanjut"; fireworks() };
 
 let cup = 0;
 $('#pour').onclick = function () { if (cup == 3) return go(cur + 1); $$('.glass i')[cup++].classList.add('on'); this.textContent = ['Tuang susu', 'Tuang espresso', 'Antar ke kurir'][cup - 1]; $('#brew').textContent = ['Manisnya sudah masuk, semanis kamu.', 'Susunya lembut, kayak pembawaanmu.', 'Here is a little Spanish latte for you. Jangan banyak banyak nanti sakit perut wkwk'][cup - 1] };
