@@ -9,7 +9,7 @@ I hope you never feel like you have to figure everything out at once. Take your 
 
 Semoga selalu dikelilingi orang-orang baik, dipermudah urusannya, dilancarkan rezekinya, dan selalu diberi kesehatan. Kalau ada hari yang nggak berjalan sesuai rencana, semoga kamu tetap punya cukup kekuatan buat melewatinya.
 
-And please, never forget how precious you are to the people around you. You deserve good things, Mimi. More than you probably realize.
+And please, never forget how precious you are to the people around you. You deserve good things nat. More than you probably realize.
 
 Pokoknya jangan lupa bahagia, jangan sering-sering begadang, dan semangat jadi tulang punggungnya WKWKWK.
 Once again, happy birthday, Mimi!
