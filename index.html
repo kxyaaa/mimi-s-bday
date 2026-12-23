@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Untukmu, di Usia 20</title>
+<meta name="claude:search" content="Petualangan ulang tahun ke-20 bernuansa ungu dalam bahasa Indonesia: tiket konser, photocard ala K-pop, meracik ramen, mengelus anak anjing pembawa surat, dan 20 bintang doa yang membentuk angka 20, dengan musik kotak.">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="world" aria-hidden="true"><i class="stardust"></i><i class="moon"></i><i class="hill h1"></i><i class="hill h2"></i><i class="hill h3"></i></div>
+<svg width="0" height="0" style="position:absolute"><defs>
+<radialGradient id="fur" cx=".38" cy=".3" r=".8"><stop stop-color="#ffe7c2"/><stop offset="1" stop-color="#d39a60"/></radialGradient>
+<linearGradient id="bowl" x1="0" x2="1"><stop stop-color="#59309a"/><stop offset=".35" stop-color="#b184ea"/><stop offset="1" stop-color="#45237d"/></linearGradient>
+<radialGradient id="soup"><stop stop-color="#f5b357"/><stop offset="1" stop-color="#a95a26"/></radialGradient></defs></svg>
+<canvas id="fx"></canvas>
+<button id="snd" aria-label="Musik nyala atau mati">♫</button>
+
+<section class="on">
+<h1>Kamu diundang!</h1>
+<button class="ticket" id="ticket"><span class="a"><b class="nm"></b>Konser spesial usia 20<br>Kursi VIP, khusus satu orang</span><span class="b">💜</span></button>
+<p>Ketuk tiketnya untuk masuk. Nyalakan suara, ya.</p>
+</section>
+
+<section>
+<h1>Idol hari ini: kamu</h1>
+<button class="pc" id="pc" aria-label="Balik photocard"><div class="in">
+<div class="face"><i>👑</i><b class="nm"></b>Visual, center, dan si paling anggun</div>
+<div class="face back"><b>Profil idol</b><p>Debut di dunia: 20 tahun lalu<br>Warna resmi: ungu<br>Maskot: anak anjing<br>Bahan bakar: ramen dan spanish latte<br>Bakat: cantik tanpa usaha</p></div></div></button>
+<p>Geser untuk memiringkan, ketuk untuk membalik.</p>
+<button class="btn next">Idol-nya lapar</button>
+</section>
+
+<section>
+<h1>Ramen ulang tahun</h1>
+<svg viewBox="0 0 300 230" width="340" role="img" aria-label="Mangkuk ramen">
+<g class="steam" fill="none" stroke="#fff8" stroke-width="5" stroke-linecap="round"><path d="M100 55q-20-20 0-40M200 55q20-20 0-40"/></g>
+<ellipse cx="150" cy="110" rx="135" ry="42" fill="#f4eaff"/><ellipse cx="150" cy="112" rx="118" ry="33" fill="url(#soup)"/>
+<path d="M55 112q25-20 45 0t45 0t45 0t50 0M70 125q25-18 45 0t45 0t50 0" fill="none" stroke="#ffe08a" stroke-width="6"/>
+<g class="top"><ellipse cx="100" cy="103" rx="27" ry="19" fill="#fff"/><circle cx="100" cy="103" r="10" fill="#ffab2e"/></g>
+<g class="top"><circle cx="160" cy="118" r="21" fill="#fff"/><path d="M160 118q9-9 0-11t-12 11t12 14t14-13" fill="none" stroke="#f36fb0" stroke-width="4"/></g>
+<g class="top"><path d="M190 60l40 8-8 50-40-10z" fill="#1f4a36"/></g>
+<g class="top"><g stroke="#8a4a35" stroke-width="3" fill="#d9917a"><ellipse cx="205" cy="111" rx="30" ry="17"/><ellipse cx="128" cy="126" rx="29" ry="15"/><path d="M188 111q17-9 34 0M112 126q16-8 32 0" fill="none" stroke="#f6d3bd"/></g></g>
+<g class="top" id="candle"><rect x="145" y="45" width="10" height="55" rx="4" fill="#b57bff"/><path id="flame" d="M150 12q18 24 0 30q-18-6 0-30" fill="#ffd35c"/></g>
+<path d="M15 110q15 105 135 112q120-7 135-112q-30 45-135 45T15 110" fill="url(#bowl)"/><path d="M45 165q105 38 210 0" fill="none" stroke="#ffe0a3" stroke-width="6" stroke-dasharray="2 14" stroke-linecap="round"/>
+</svg>
+<p id="cook">Racik ramennya. Tiap topping punya harapan.</p>
+<div class="chips"><button data-m="Telur: semoga selalu ada awal yang baik.">Telur</button><button data-m="Narutomaki: semoga harimu berputar ke arah bahagia.">Narutomaki</button><button data-m="Nori: semoga selalu ada yang menjagamu.">Nori</button><button data-m="Daging: semoga kamu selalu kuat dan rezekimu tebal.">Daging</button></div>
+<button class="btn hide" id="blow">Tiup lilinnya</button>
+</section>
+
+<section>
+<h1>Spanish latte buat Mimi</h1>
+<div class="glass" aria-hidden="true"><i></i><i></i><i></i></div>
+<p id="brew">Racik sendiri, ya. Mulai dari yang manis.</p>
+<button class="btn" id="pour">Tuang susu kental manis</button>
+</section>
+
+<section>
+<h1>Ada kurir berbulu</h1>
+<button class="pup" id="pup" aria-label="Elus anak anjing"><svg viewBox="0 0 220 220">
+<path class="tail" d="M155 170q45 0 40-45" fill="none" stroke="#e7b980" stroke-width="18" stroke-linecap="round"/>
+<ellipse cx="110" cy="165" rx="58" ry="48" fill="url(#fur)"/><ellipse cx="110" cy="175" rx="32" ry="34" fill="#fff3df"/>
+<circle cx="110" cy="85" r="62" fill="url(#fur)"/><path d="M62 42Q10 55 30 125q28 5 40-55M158 42q52 13 32 83q-28 5-40-55" fill="#a86f45"/>
+<ellipse cx="110" cy="107" rx="32" ry="25" fill="#fff3df"/><circle cx="86" cy="80" r="9" fill="#2b1738"/><circle cx="134" cy="80" r="9" fill="#2b1738"/><circle cx="89" cy="77" r="3" fill="#fff"/><circle cx="137" cy="77" r="3" fill="#fff"/>
+<ellipse cx="110" cy="98" rx="11" ry="8" fill="#2b1738"/><path d="M96 113q14 13 28 0" fill="none" stroke="#2b1738" stroke-width="4"/>
+<path d="M75 137q35 18 70 0" fill="none" stroke="#9b4fe0" stroke-width="12"/><rect x="88" y="152" width="44" height="30" rx="3" fill="#fff"/><path d="M88 153l22 17 22-17" fill="none" stroke="#9b4fe0" stroke-width="3"/></svg></button>
+<p id="petmsg">Dia bawa surat. Elus 5 kali supaya mau memberikannya.</p>
+<div class="letter hide" id="letter"></div>
+<button class="btn next hide" id="tosky">Lihat langit untukmu</button>
+</section>
+
+<section>
+<h1>20 doa untukmu</h1>
+<div class="sky" id="sky"><svg viewBox="0 0 100 68"><polyline points="8,18 15,8 27,7 36,16 33,29 24,39 15,49 8,60 23,60 39,60"/><polyline points="72,7 83,12 89,25 89,42 83,55 72,61 61,55 55,42 55,25 61,12 72,7"/></svg></div>
+<p id="wish" aria-live="polite">Nyalakan 20 bintang, lalu lihat apa yang muncul.</p>
+<button class="btn hide again" onclick="location.reload()">Ulangi dari awal</button>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
