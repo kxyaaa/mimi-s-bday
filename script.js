@@ -1,5 +1,5 @@
 /* GANTI DI SINI */
-const NAMA = "Natalia", DARI = "Kei (Che) ♡";
+const NAMA = "Natalia", DARI = "Kei ";
 const SURAT = `Dear Natuy,
 
 SELAMAT ULANG TAHUNNN, MIMIII!!
