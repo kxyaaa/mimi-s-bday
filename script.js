@@ -12,7 +12,8 @@ Semoga selalu dikelilingi orang-orang baik, dipermudah urusannya, dilancarkan re
 And please, never forget how precious you are to the people around you. You deserve good things nat. More than you probably realize.
 
 Pokoknya jangan lupa bahagia, jangan sering-sering begadang, dan semangat jadi tulang punggungnya WKWKWK.
-Once again, happy birthday, Mimi!
+
+Once again, happy birthday, Natuy!
 
 Here's to more laughter, random stories, silly moments, and beautiful memories ahead.
 
